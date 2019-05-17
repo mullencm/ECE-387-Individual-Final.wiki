@@ -1,1 +1,7 @@
-nnn
+The muscle sensor was a very simple component. What I mean by this is that it took wires to 5v, ground and its output signal went into an analog pin on the Arduino. The code behind it was also simplistic and closely matched that of the analogRead Arduino example. The main issue with this component was connectivity. Originally I had the three wires needed wrapping around the ports on the muscle sensor. It worked a few times before inevitably beginning to fail. I went to solder connection onto the sensor, thinking this would resolve the problem, but it did not. What I've come to conclude was that the sensor blew an internal fuse, as it no longer turns on. The main purpose of this sensor was to test if a bicep was completed (and within the proper form read by using gyroscope) so it was swapped for a button. The button will be made high to examine a flex currently underway and low once it was completed. Again I am doing this as my sensor broke and I do not have the money or time to replace it. 
+
+
+The gyroscope gives very strange data at first until you realize what you need from it. For this project, I was only using GyX and GyY as they accurately measure the tilt, i.e. a bad curl. Realizing this fact it occurred to me that I did not need the confusing accelerometer values. I began to construct the If statements from here. 
+
+
+Halfway through work on the project, my Mega board gave out. The Mega no longer connects to computers. I was concerned at first about not having enough pins for the project but soon realized I was alright and continued work using an Arduino Uno.
