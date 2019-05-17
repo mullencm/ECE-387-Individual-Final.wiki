@@ -1,0 +1,1 @@
+By use of an LCD and piezo buzzer a semi-vague user interface was created. This interface serves the purpose of relaying messages to the user, and if there is a correction needed to alert the user about it using the piezo.
